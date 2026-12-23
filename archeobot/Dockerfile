@@ -1,4 +1,4 @@
-FROM quay.io/operator-framework/ansible-operator:v1.8.0
+FROM registry.redhat.io/openshift4/ose-ansible-rhel9-operator:v4.20
 
 COPY requirements.yaml ${HOME}/requirements.yaml
 RUN ansible-galaxy collection install -r ${HOME}/requirements.yaml \
