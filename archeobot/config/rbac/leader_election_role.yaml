@@ -23,3 +23,8 @@ rules:
   verbs:
   - create
   - patch
+# Adding leases to support the change of base image:
+#   ansible-operator:1.8.0 --> ose-ansible-rhel9-operator:v4.20
+- apiGroups: ["coordination.k8s.io"]
+  resources: ["leases"]
+  verbs: ["get", "list", "watch", "create", "update", "patch", "delete"]

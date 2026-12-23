@@ -1,5 +1,5 @@
 ---
 collections:
   - cloud.common
-  - community.kubernetes
+  - kubernetes.core
   - operator_sdk.util
